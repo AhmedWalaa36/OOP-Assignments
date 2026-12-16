@@ -1,0 +1,14 @@
+C:\Users\ahmed\Desktop\oop\ConsoleApp\bin\Debug\net8.0\ConsoleApp.exe
+C:\Users\ahmed\Desktop\oop\ConsoleApp\bin\Debug\net8.0\ConsoleApp.deps.json
+C:\Users\ahmed\Desktop\oop\ConsoleApp\bin\Debug\net8.0\ConsoleApp.runtimeconfig.json
+C:\Users\ahmed\Desktop\oop\ConsoleApp\bin\Debug\net8.0\ConsoleApp.dll
+C:\Users\ahmed\Desktop\oop\ConsoleApp\bin\Debug\net8.0\ConsoleApp.pdb
+C:\Users\ahmed\Desktop\oop\ConsoleApp\obj\Debug\net8.0\ConsoleApp.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\ahmed\Desktop\oop\ConsoleApp\obj\Debug\net8.0\ConsoleApp.AssemblyInfoInputs.cache
+C:\Users\ahmed\Desktop\oop\ConsoleApp\obj\Debug\net8.0\ConsoleApp.AssemblyInfo.cs
+C:\Users\ahmed\Desktop\oop\ConsoleApp\obj\Debug\net8.0\ConsoleApp.csproj.CoreCompileInputs.cache
+C:\Users\ahmed\Desktop\oop\ConsoleApp\obj\Debug\net8.0\ConsoleApp.dll
+C:\Users\ahmed\Desktop\oop\ConsoleApp\obj\Debug\net8.0\refint\ConsoleApp.dll
+C:\Users\ahmed\Desktop\oop\ConsoleApp\obj\Debug\net8.0\ConsoleApp.pdb
+C:\Users\ahmed\Desktop\oop\ConsoleApp\obj\Debug\net8.0\ConsoleApp.genruntimeconfig.cache
+C:\Users\ahmed\Desktop\oop\ConsoleApp\obj\Debug\net8.0\ref\ConsoleApp.dll
