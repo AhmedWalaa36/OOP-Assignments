@@ -7,7 +7,7 @@ using System.Threading.Tasks;
 
 namespace ConsoleApp
 {
-    internal partial  class Shipment
+    internal static partial  class Shipment
     {
         public static int TotalShipmentsCreated;
         protected string _trackingCode;
@@ -91,7 +91,7 @@ namespace ConsoleApp
                 }
             }
         }
-        public virtual decimal EstimatedCost { get; }
+        public abstract decimal EstimatedCost { get; }
         
         public void UpdateDeliveryFee(decimal newFee)
         {
@@ -127,17 +127,9 @@ namespace ConsoleApp
             }
         }
 
-        public virtual void PrintShipment()
-        {
-            Console.WriteLine($"Tracking Code: {_trackingCode}");
-            Console.WriteLine($"Description: {_description}");
-            Console.WriteLine($"Weight: {_weight}");
-            Console.WriteLine($"Delivery Fee: {_deliveryFee}");
-            Console.WriteLine($"Estimated Cost: {EstimatedCost}");
-            Console.WriteLine($"Destination : {Destination.GetFullAddress()}");
-        }
-
-        //public abstract Shipment CopyShipment();
+        public abstract void PrintShipment();
+       
+        public abstract Shipment CopyShipment();
 
         public Shipment ShallowCopy()
         {
